@@ -29,6 +29,9 @@ export default defineConfig(({ mode }) => ({
 	],
 	resolve: {
 		alias: { "@": path.resolve(__dirname, "./src") },
+		// `@redvida/bloques` es un paquete enlazado (`link:../paquetes/bloques`) que trae su propio
+		// React de desarrollo: sin `dedupe` se cargarían dos copias y los hooks fallarían.
+		dedupe: ["react", "react-dom", "zod"],
 	},
 	server: {
 		port: 5173,

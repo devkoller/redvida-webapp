@@ -1,132 +1,72 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react"
 
-import { archivoDeLogo, esLogo, LOGO_POR_OMISION, type LogoId } from "@/lib/logos"
-import { PALETA_POR_OMISION, esPaleta, type PaletaId } from "@/lib/temas"
-
-type Theme = "light" | "dark" | "system"
+type Theme = "light" | "dark"
 
 interface ThemeProviderState {
 	theme: Theme
 	setTheme: (theme: Theme) => void
-	resolved: "light" | "dark"
-	paleta: PaletaId
-	setPaleta: (paleta: PaletaId) => void
-	logo: LogoId
-	setLogo: (logo: LogoId) => void
+	resolved: Theme
 }
 
 const ALMACEN = "redvida-theme"
-export const ALMACEN_PALETA = "redvida-paleta"
-export const ALMACEN_LOGO = "redvida-logo"
-/** Id del `<link>` de favicon en `index.html`; el efecto de logo lo reapunta. */
-export const ID_FAVICON = "favicon-link"
 
 const ThemeContext = createContext<ThemeProviderState>({
-	theme: "system",
+	theme: "dark",
 	setTheme: () => undefined,
-	resolved: "light",
-	paleta: PALETA_POR_OMISION,
-	setPaleta: () => undefined,
-	logo: LOGO_POR_OMISION,
-	setLogo: () => undefined,
+	resolved: "dark",
 })
 
+/** Lee la elección guardada. Cualquier otro valor (o ninguno) cae en oscuro. */
+function temaGuardado(porOmision: Theme): Theme {
+	try {
+		return localStorage.getItem(ALMACEN) === "light" ? "light" : porOmision
+	} catch {
+		/* Safari en navegación privada lanza al tocar localStorage. */
+		return porOmision
+	}
+}
+
 /**
- * Tema de la página: tres ejes independientes.
+ * Claro u oscuro de la página.
  *
- * - `theme` decide claro u oscuro. Por omisión `system`, que respeta lo que la
- *   persona ya eligió en su dispositivo en vez de imponer un modo.
- * - `paleta` decide la combinación de color de marca. Cada paleta trae sus
- *   propias versiones clara y oscura, así que los dos ejes se combinan sin
- *   pisarse: elegir "biotecnología" no obliga a salir del modo oscuro.
- * - `logo` decide cuál de las 3 propuestas de imagen sustituye a la insignia
- *   de texto "RV" en encabezado, pie y panel — y también el ícono de la
- *   pestaña del navegador, que es el único lugar de los cuatro que no puede
- *   leer clases de Tailwind: se actualiza reapuntando `href` del `<link>` de
- *   favicon en `index.html` por su id (`ID_FAVICON`).
+ * Por omisión siempre es **oscuro**, sin importar la preferencia del sistema
+ * operativo. Quien cambia a claro con el botón del encabezado deja la elección
+ * en `localStorage` y la conserva en sus siguientes visitas.
  *
- * Los tres se aplican al `<html>` (clase y `data-*`) y no a un contenedor,
- * para que alcancen también a lo que se renderiza en portales: menús, diálogos
- * y avisos quedan fuera del árbol de la aplicación.
+ * La combinación de color (Limpia y médica) y el logotipo (Propuesta 2) ya no
+ * son elegibles: la paleta va fija como `data-paleta="limpia"` en el `<html>`
+ * de `index.html`, y el logo en `src/lib/logos.ts`.
+ *
+ * La clase se aplica al `<html>` y no a un contenedor, para que alcance también
+ * a lo que se renderiza en portales: menús, diálogos y avisos quedan fuera del
+ * árbol de la aplicación.
  */
 export function ThemeProvider({
 	children,
-	defaultTheme = "system",
+	defaultTheme = "dark",
 }: {
 	children: ReactNode
 	defaultTheme?: Theme
 }) {
-	const [theme, setThemeState] = useState<Theme>(
-		() => (localStorage.getItem(ALMACEN) as Theme) || defaultTheme,
-	)
-	const [resolved, setResolved] = useState<"light" | "dark">("light")
-	const [paleta, setPaletaState] = useState<PaletaId>(() => {
-		const guardada = localStorage.getItem(ALMACEN_PALETA)
-		return esPaleta(guardada) ? guardada : PALETA_POR_OMISION
-	})
-	const [logo, setLogoState] = useState<LogoId>(() => {
-		const guardado = localStorage.getItem(ALMACEN_LOGO)
-		return esLogo(guardado) ? guardado : LOGO_POR_OMISION
-	})
+	const [theme, setThemeState] = useState<Theme>(() => temaGuardado(defaultTheme))
 
 	useEffect(() => {
 		const root = window.document.documentElement
-		const media = window.matchMedia("(prefers-color-scheme: dark)")
-
-		const aplicar = () => {
-			const efectivo = theme === "system" ? (media.matches ? "dark" : "light") : theme
-			root.classList.remove("light", "dark")
-			root.classList.add(efectivo)
-			setResolved(efectivo)
-		}
-
-		aplicar()
-		// Si está en `system`, seguir los cambios del sistema operativo en vivo.
-		if (theme === "system") {
-			media.addEventListener("change", aplicar)
-			return () => media.removeEventListener("change", aplicar)
-		}
+		root.classList.remove("light", "dark")
+		root.classList.add(theme)
 	}, [theme])
 
-	useEffect(() => {
-		const root = window.document.documentElement
-		// La paleta institucional es la de `index.css`: se representa quitando el
-		// atributo, no añadiendo un bloque que repita los mismos valores.
-		if (paleta === PALETA_POR_OMISION) delete root.dataset.paleta
-		else root.dataset.paleta = paleta
-	}, [paleta])
-
-	useEffect(() => {
-		const root = window.document.documentElement
-		if (logo === LOGO_POR_OMISION) delete root.dataset.logo
-		else root.dataset.logo = logo
-
-		// El favicon vive fuera del árbol de React (es un `<link>` estático de
-		// `index.html`), así que se actualiza a mano por id en vez de con JSX.
-		const enlace = document.getElementById(ID_FAVICON) as HTMLLinkElement | null
-		if (enlace) {
-			enlace.href = archivoDeLogo(logo) ?? "/favicon.svg"
-			enlace.type = logo === LOGO_POR_OMISION ? "image/svg+xml" : "image/png"
-		}
-	}, [logo])
-
 	const setTheme = (nuevo: Theme) => {
-		localStorage.setItem(ALMACEN, nuevo)
+		try {
+			localStorage.setItem(ALMACEN, nuevo)
+		} catch {
+			/* Sin localStorage la elección dura solo esta visita. */
+		}
 		setThemeState(nuevo)
 	}
 
-	const setPaleta = (nueva: PaletaId) => {
-		localStorage.setItem(ALMACEN_PALETA, nueva)
-		setPaletaState(nueva)
-	}
-
-	const setLogo = (nuevo: LogoId) => {
-		localStorage.setItem(ALMACEN_LOGO, nuevo)
-		setLogoState(nuevo)
-	}
-
 	return (
-		<ThemeContext.Provider value={{ theme, setTheme, resolved, paleta, setPaleta, logo, setLogo }}>
+		<ThemeContext.Provider value={{ theme, setTheme, resolved: theme }}>
 			{children}
 		</ThemeContext.Provider>
 	)

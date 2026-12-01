@@ -2,7 +2,6 @@ import { Link, useNavigate } from "@tanstack/react-router"
 import { LogOut, Menu, UserCog, X } from "lucide-react"
 import { useState } from "react"
 
-import { useTheme } from "@/components/theme-provider"
 import { Button } from "@/components/ui/button"
 import {
 	DropdownMenu,
@@ -12,7 +11,7 @@ import {
 	DropdownMenuSeparator,
 	DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu"
-import { archivoDeLogo } from "@/lib/logos"
+import { LOGO } from "@/lib/logos"
 import { useSessionStore } from "@/stores/sessionStore"
 import { logout } from "./api"
 import { seccionesVisibles } from "./secciones"
@@ -26,24 +25,13 @@ import { seccionesVisibles } from "./secciones"
  * el resto de la navegación.
  */
 function Marca() {
-	const { logo } = useTheme()
-	const archivoLogo = archivoDeLogo(logo)
 	return (
 		<Link
 			to="/"
 			className="flex shrink-0 items-center gap-2 font-semibold tracking-tight"
 			aria-label="RedVida, ir al sitio público"
 		>
-			{archivoLogo ? (
-				<img src={archivoLogo} alt="" aria-hidden className="size-6 object-contain" />
-			) : (
-				<span
-					aria-hidden
-					className="bg-primary text-primary-foreground grid size-6 place-items-center rounded text-[10px] font-bold"
-				>
-					RV
-				</span>
-			)}
+			<img src={LOGO} alt="" aria-hidden className="size-6 object-contain" />
 			Red<span className="text-primary-accent">Vida</span>
 			<span className="text-muted-foreground text-xs font-normal">Panel</span>
 		</Link>

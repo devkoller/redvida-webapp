@@ -1,40 +1,78 @@
 import { Link } from "@tanstack/react-router"
 
-import { useTheme } from "@/components/theme-provider"
-import { archivoDeLogo } from "@/lib/logos"
+import { useSitioPublico } from "@/features/sitio/publico/api"
+import { EnlaceSitio } from "@/features/sitio/publico/EnlaceSitio"
+import { hrefDeRuta } from "@/features/sitio/publico/navegacion"
+import { LOGO } from "@/lib/logos"
 
 export function PublicFooter() {
-	const { logo } = useTheme()
-	const archivoLogo = archivoDeLogo(logo)
+	// Secciones y contacto salen del constructor (Contenido › Configuración del sitio). Si la API
+	// no responde, el pie conserva lo fijo: registro y enlaces legales.
+	const { data } = useSitioPublico()
+	const secciones = (data?.menu ?? []).filter((n) => n.ruta !== "")
+	const contacto = data?.sitio.contacto
 
 	return (
 		<footer id="contacto" className="border-border/60 bg-muted/30 mt-auto scroll-mt-20 border-t">
-			<div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:px-6 md:grid-cols-3">
+			<div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:px-6 md:grid-cols-4">
 				<div>
 					<div className="flex items-center gap-2.5">
-						{archivoLogo ? (
-							<img
-								src={archivoLogo}
-								alt=""
-								aria-hidden
-								className="size-9 shrink-0 object-contain"
-							/>
-						) : (
-							<span
-								aria-hidden
-								className="bg-primary text-primary-foreground grid h-9 w-9 shrink-0 place-items-center rounded-lg text-sm font-bold"
-							>
-								RV
-							</span>
-						)}
+						<img src={LOGO} alt="" aria-hidden className="size-9 shrink-0 object-contain" />
 						<span className="font-semibold tracking-tight">
 							Red<span className="text-primary-accent">Vida</span>
 						</span>
 					</div>
 					<p className="text-muted-foreground mt-3 max-w-xs text-sm leading-relaxed">
-						Registro Público de Donadores Voluntarios de Células Madre Hematopoyéticas.
+						{data?.sitio.descripcion ??
+							"Registro Público de Donadores Voluntarios de Células Madre Hematopoyéticas."}
 					</p>
+					{contacto && (contacto.correo || contacto.telefono || contacto.direccion) && (
+						<ul className="text-muted-foreground mt-4 space-y-1 text-sm">
+							{contacto.correo && (
+								<li>
+									<a
+										href={`mailto:${contacto.correo}`}
+										className="hover:text-foreground transition-colors"
+									>
+										{contacto.correo}
+									</a>
+								</li>
+							)}
+							{contacto.telefono && <li>{contacto.telefono}</li>}
+							{contacto.direccion && <li>{contacto.direccion}</li>}
+						</ul>
+					)}
+					{data?.sitio.pieTexto && (
+						<p className="text-muted-foreground mt-3 max-w-xs text-xs whitespace-pre-wrap">
+							{data.sitio.pieTexto}
+						</p>
+					)}
 				</div>
+
+				<nav aria-label="Secciones del sitio">
+					<h2 className="text-sm font-semibold">El sitio</h2>
+					<ul className="text-muted-foreground mt-3 space-y-2 text-sm">
+						{secciones.map((n) => (
+							<li key={n.id}>
+								<EnlaceSitio
+									href={hrefDeRuta(n.ruta)}
+									className="hover:text-foreground transition-colors"
+								>
+									{n.titulo}
+								</EnlaceSitio>
+							</li>
+						))}
+						<li>
+							<Link
+								to="/buscar"
+								search={{ q: "" }}
+								className="hover:text-foreground transition-colors"
+							>
+								Buscar
+							</Link>
+						</li>
+					</ul>
+				</nav>
 
 				<nav aria-label="Enlaces del sitio">
 					<h2 className="text-sm font-semibold">El registro</h2>
@@ -42,11 +80,6 @@ export function PublicFooter() {
 						<li>
 							<Link to="/registro" className="hover:text-foreground transition-colors">
 								Registrarme
-							</Link>
-						</li>
-						<li>
-							<Link to="/preguntas" className="hover:text-foreground transition-colors">
-								Preguntas frecuentes
 							</Link>
 						</li>
 						<li>
@@ -80,10 +113,7 @@ export function PublicFooter() {
 
 			<div className="border-border/60 border-t">
 				<div className="text-muted-foreground mx-auto max-w-6xl px-4 py-5 text-xs sm:px-6">
-					<p>
-						Proyecto financiado por FODECIJAL para Atender Retos Sociales 2026 — COECyTJAL. Folio
-						estatal 12207.
-					</p>
+					<p>© {new Date().getFullYear()} RedVida®. Todos los derechos reservados.</p>
 				</div>
 			</div>
 		</footer>

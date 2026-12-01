@@ -1,8 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router"
 
-import { Propuesta1Page } from "@/features/propuesta-1"
+import { Portada } from "@/features/sitio/publico/Portada"
 
-/** Portada: la landing narrativa. Ver `features/propuesta-1/index.tsx`. */
+/** Portada: la página de inicio del constructor, con respaldo embebido (RV-7.5). */
 export const Route = createFileRoute("/")({
-	component: Propuesta1Page,
+	component: Portada,
 })

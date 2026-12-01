@@ -10,13 +10,13 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as SplatRouteImport } from './routes/$'
 import { Route as AdminRouteRouteImport } from './routes/admin/route'
 import { Route as AvisoPrivacidadRouteImport } from './routes/aviso-privacidad'
+import { Route as BuscarRouteImport } from './routes/buscar'
 import { Route as DerechosArcoRouteImport } from './routes/derechos-arco'
 import { Route as LoginRouteImport } from './routes/login'
 import { Route as MiCitaRouteImport } from './routes/mi-cita'
-import { Route as PreguntasRouteImport } from './routes/preguntas'
-import { Route as Propuesta1RouteImport } from './routes/propuesta-1'
 import { Route as AdminIndexRouteImport } from './routes/admin/index'
 import { Route as AdminArcoRouteImport } from './routes/admin/arco'
 import { Route as AdminAuditoriaRouteImport } from './routes/admin/auditoria'
@@ -27,23 +27,36 @@ import { Route as AdminDashboardRouteImport } from './routes/admin/dashboard'
 import { Route as AdminElegibilidadRouteImport } from './routes/admin/elegibilidad'
 import { Route as AdminHlaRouteImport } from './routes/admin/hla'
 import { Route as AdminRetencionRouteImport } from './routes/admin/retencion'
+import { Route as AdminSitioRouteRouteImport } from './routes/admin/sitio/route'
 import { Route as AdminUsuariosRouteImport } from './routes/admin/usuarios'
 import { Route as RegistroIndexRouteImport } from './routes/registro/index'
 import { Route as RegistroEstatusRouteImport } from './routes/registro/estatus'
 import { Route as AdminContenidoIndexRouteImport } from './routes/admin/contenido.index'
 import { Route as AdminDonadoresIndexRouteImport } from './routes/admin/donadores.index'
 import { Route as AdminDonadoresCodigoRouteImport } from './routes/admin/donadores.$codigo'
-import { Route as AdminContenidoPaginaIdIndexRouteImport } from './routes/admin/contenido.$paginaId.index'
-import { Route as AdminContenidoPaginaIdVersionesRouteImport } from './routes/admin/contenido.$paginaId.versiones'
+import { Route as AdminSitioIndexRouteImport } from './routes/admin/sitio/index'
 import { Route as AdminContenidoAvisoPrivacidadIndexRouteImport } from './routes/admin/contenido.aviso-privacidad.index'
 import { Route as AdminContenidoAvisoPrivacidadNuevaRouteImport } from './routes/admin/contenido.aviso-privacidad.nueva'
 import { Route as AdminContenidoConsentimientoIndexRouteImport } from './routes/admin/contenido.consentimiento.index'
 import { Route as AdminContenidoConsentimientoNuevaRouteImport } from './routes/admin/contenido.consentimiento.nueva'
-import { Route as AdminContenidoPaginaIdBloquesBloqueIdRouteImport } from './routes/admin/contenido.$paginaId.bloques.$bloqueId'
+import { Route as AdminSitioArchivosIndexRouteImport } from './routes/admin/sitio/archivos.index'
+import { Route as AdminSitioArchivosArchivoIdRouteImport } from './routes/admin/sitio/archivos.$archivoId'
+import { Route as AdminSitioConfiguracionIndexRouteImport } from './routes/admin/sitio/configuracion.index'
+import { Route as AdminSitioConfiguracionEditarRouteImport } from './routes/admin/sitio/configuracion.editar'
+import { Route as AdminSitioNoticiasIndexRouteImport } from './routes/admin/sitio/noticias.index'
+import { Route as AdminSitioPublicacionesIndexRouteImport } from './routes/admin/sitio/publicaciones.index'
+import { Route as AdminSitioPaginasPaginaIdIndexRouteImport } from './routes/admin/sitio/paginas.$paginaId.index'
+import { Route as AdminSitioPaginasPaginaIdEditarRouteImport } from './routes/admin/sitio/paginas.$paginaId.editar'
+import { Route as AdminSitioPaginasPaginaIdHistorialRouteImport } from './routes/admin/sitio/paginas.$paginaId.historial'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SplatRoute = SplatRouteImport.update({
+  id: '/$',
+  path: '/$',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AdminRouteRoute = AdminRouteRouteImport.update({
@@ -54,6 +67,11 @@ const AdminRouteRoute = AdminRouteRouteImport.update({
 const AvisoPrivacidadRoute = AvisoPrivacidadRouteImport.update({
   id: '/aviso-privacidad',
   path: '/aviso-privacidad',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BuscarRoute = BuscarRouteImport.update({
+  id: '/buscar',
+  path: '/buscar',
   getParentRoute: () => rootRouteImport,
 } as any)
 const DerechosArcoRoute = DerechosArcoRouteImport.update({
@@ -69,16 +87,6 @@ const LoginRoute = LoginRouteImport.update({
 const MiCitaRoute = MiCitaRouteImport.update({
   id: '/mi-cita',
   path: '/mi-cita',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PreguntasRoute = PreguntasRouteImport.update({
-  id: '/preguntas',
-  path: '/preguntas',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const Propuesta1Route = Propuesta1RouteImport.update({
-  id: '/propuesta-1',
-  path: '/propuesta-1',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AdminIndexRoute = AdminIndexRouteImport.update({
@@ -131,6 +139,11 @@ const AdminRetencionRoute = AdminRetencionRouteImport.update({
   path: '/retencion',
   getParentRoute: () => AdminRouteRoute,
 } as any)
+const AdminSitioRouteRoute = AdminSitioRouteRouteImport.update({
+  id: '/sitio',
+  path: '/sitio',
+  getParentRoute: () => AdminRouteRoute,
+} as any)
 const AdminUsuariosRoute = AdminUsuariosRouteImport.update({
   id: '/usuarios',
   path: '/usuarios',
@@ -161,18 +174,11 @@ const AdminDonadoresCodigoRoute = AdminDonadoresCodigoRouteImport.update({
   path: '/donadores/$codigo',
   getParentRoute: () => AdminRouteRoute,
 } as any)
-const AdminContenidoPaginaIdIndexRoute =
-  AdminContenidoPaginaIdIndexRouteImport.update({
-    id: '/contenido/$paginaId/',
-    path: '/contenido/$paginaId/',
-    getParentRoute: () => AdminRouteRoute,
-  } as any)
-const AdminContenidoPaginaIdVersionesRoute =
-  AdminContenidoPaginaIdVersionesRouteImport.update({
-    id: '/contenido/$paginaId/versiones',
-    path: '/contenido/$paginaId/versiones',
-    getParentRoute: () => AdminRouteRoute,
-  } as any)
+const AdminSitioIndexRoute = AdminSitioIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => AdminSitioRouteRoute,
+} as any)
 const AdminContenidoAvisoPrivacidadIndexRoute =
   AdminContenidoAvisoPrivacidadIndexRouteImport.update({
     id: '/contenido/aviso-privacidad/',
@@ -197,22 +203,69 @@ const AdminContenidoConsentimientoNuevaRoute =
     path: '/contenido/consentimiento/nueva',
     getParentRoute: () => AdminRouteRoute,
   } as any)
-const AdminContenidoPaginaIdBloquesBloqueIdRoute =
-  AdminContenidoPaginaIdBloquesBloqueIdRouteImport.update({
-    id: '/contenido/$paginaId/bloques/$bloqueId',
-    path: '/contenido/$paginaId/bloques/$bloqueId',
-    getParentRoute: () => AdminRouteRoute,
+const AdminSitioArchivosIndexRoute = AdminSitioArchivosIndexRouteImport.update({
+  id: '/archivos/',
+  path: '/archivos/',
+  getParentRoute: () => AdminSitioRouteRoute,
+} as any)
+const AdminSitioArchivosArchivoIdRoute =
+  AdminSitioArchivosArchivoIdRouteImport.update({
+    id: '/archivos/$archivoId',
+    path: '/archivos/$archivoId',
+    getParentRoute: () => AdminSitioRouteRoute,
+  } as any)
+const AdminSitioConfiguracionIndexRoute =
+  AdminSitioConfiguracionIndexRouteImport.update({
+    id: '/configuracion/',
+    path: '/configuracion/',
+    getParentRoute: () => AdminSitioRouteRoute,
+  } as any)
+const AdminSitioConfiguracionEditarRoute =
+  AdminSitioConfiguracionEditarRouteImport.update({
+    id: '/configuracion/editar',
+    path: '/configuracion/editar',
+    getParentRoute: () => AdminSitioRouteRoute,
+  } as any)
+const AdminSitioNoticiasIndexRoute = AdminSitioNoticiasIndexRouteImport.update({
+  id: '/noticias/',
+  path: '/noticias/',
+  getParentRoute: () => AdminSitioRouteRoute,
+} as any)
+const AdminSitioPublicacionesIndexRoute =
+  AdminSitioPublicacionesIndexRouteImport.update({
+    id: '/publicaciones/',
+    path: '/publicaciones/',
+    getParentRoute: () => AdminSitioRouteRoute,
+  } as any)
+const AdminSitioPaginasPaginaIdIndexRoute =
+  AdminSitioPaginasPaginaIdIndexRouteImport.update({
+    id: '/paginas/$paginaId/',
+    path: '/paginas/$paginaId/',
+    getParentRoute: () => AdminSitioRouteRoute,
+  } as any)
+const AdminSitioPaginasPaginaIdEditarRoute =
+  AdminSitioPaginasPaginaIdEditarRouteImport.update({
+    id: '/paginas/$paginaId/editar',
+    path: '/paginas/$paginaId/editar',
+    getParentRoute: () => AdminSitioRouteRoute,
+  } as any)
+const AdminSitioPaginasPaginaIdHistorialRoute =
+  AdminSitioPaginasPaginaIdHistorialRouteImport.update({
+    id: '/paginas/$paginaId/historial',
+    path: '/paginas/$paginaId/historial',
+    getParentRoute: () => AdminSitioRouteRoute,
   } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/admin': typeof AdminRouteRouteWithChildren
+  '/$': typeof SplatRoute
   '/aviso-privacidad': typeof AvisoPrivacidadRoute
+  '/buscar': typeof BuscarRoute
   '/derechos-arco': typeof DerechosArcoRoute
   '/login': typeof LoginRoute
   '/mi-cita': typeof MiCitaRoute
-  '/preguntas': typeof PreguntasRoute
-  '/propuesta-1': typeof Propuesta1Route
+  '/admin/sitio': typeof AdminSitioRouteRouteWithChildren
   '/admin/arco': typeof AdminArcoRoute
   '/admin/auditoria': typeof AdminAuditoriaRoute
   '/admin/citas': typeof AdminCitasRoute
@@ -229,22 +282,29 @@ export interface FileRoutesByFullPath {
   '/admin/donadores/$codigo': typeof AdminDonadoresCodigoRoute
   '/admin/contenido/': typeof AdminContenidoIndexRoute
   '/admin/donadores/': typeof AdminDonadoresIndexRoute
-  '/admin/contenido/$paginaId/versiones': typeof AdminContenidoPaginaIdVersionesRoute
+  '/admin/sitio/': typeof AdminSitioIndexRoute
   '/admin/contenido/aviso-privacidad/nueva': typeof AdminContenidoAvisoPrivacidadNuevaRoute
   '/admin/contenido/consentimiento/nueva': typeof AdminContenidoConsentimientoNuevaRoute
-  '/admin/contenido/$paginaId/': typeof AdminContenidoPaginaIdIndexRoute
+  '/admin/sitio/archivos/$archivoId': typeof AdminSitioArchivosArchivoIdRoute
+  '/admin/sitio/configuracion/editar': typeof AdminSitioConfiguracionEditarRoute
   '/admin/contenido/aviso-privacidad/': typeof AdminContenidoAvisoPrivacidadIndexRoute
   '/admin/contenido/consentimiento/': typeof AdminContenidoConsentimientoIndexRoute
-  '/admin/contenido/$paginaId/bloques/$bloqueId': typeof AdminContenidoPaginaIdBloquesBloqueIdRoute
+  '/admin/sitio/archivos/': typeof AdminSitioArchivosIndexRoute
+  '/admin/sitio/configuracion/': typeof AdminSitioConfiguracionIndexRoute
+  '/admin/sitio/noticias/': typeof AdminSitioNoticiasIndexRoute
+  '/admin/sitio/publicaciones/': typeof AdminSitioPublicacionesIndexRoute
+  '/admin/sitio/paginas/$paginaId/editar': typeof AdminSitioPaginasPaginaIdEditarRoute
+  '/admin/sitio/paginas/$paginaId/historial': typeof AdminSitioPaginasPaginaIdHistorialRoute
+  '/admin/sitio/paginas/$paginaId/': typeof AdminSitioPaginasPaginaIdIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/$': typeof SplatRoute
   '/aviso-privacidad': typeof AvisoPrivacidadRoute
+  '/buscar': typeof BuscarRoute
   '/derechos-arco': typeof DerechosArcoRoute
   '/login': typeof LoginRoute
   '/mi-cita': typeof MiCitaRoute
-  '/preguntas': typeof PreguntasRoute
-  '/propuesta-1': typeof Propuesta1Route
   '/admin/arco': typeof AdminArcoRoute
   '/admin/auditoria': typeof AdminAuditoriaRoute
   '/admin/citas': typeof AdminCitasRoute
@@ -261,24 +321,32 @@ export interface FileRoutesByTo {
   '/admin/donadores/$codigo': typeof AdminDonadoresCodigoRoute
   '/admin/contenido': typeof AdminContenidoIndexRoute
   '/admin/donadores': typeof AdminDonadoresIndexRoute
-  '/admin/contenido/$paginaId/versiones': typeof AdminContenidoPaginaIdVersionesRoute
+  '/admin/sitio': typeof AdminSitioIndexRoute
   '/admin/contenido/aviso-privacidad/nueva': typeof AdminContenidoAvisoPrivacidadNuevaRoute
   '/admin/contenido/consentimiento/nueva': typeof AdminContenidoConsentimientoNuevaRoute
-  '/admin/contenido/$paginaId': typeof AdminContenidoPaginaIdIndexRoute
+  '/admin/sitio/archivos/$archivoId': typeof AdminSitioArchivosArchivoIdRoute
+  '/admin/sitio/configuracion/editar': typeof AdminSitioConfiguracionEditarRoute
   '/admin/contenido/aviso-privacidad': typeof AdminContenidoAvisoPrivacidadIndexRoute
   '/admin/contenido/consentimiento': typeof AdminContenidoConsentimientoIndexRoute
-  '/admin/contenido/$paginaId/bloques/$bloqueId': typeof AdminContenidoPaginaIdBloquesBloqueIdRoute
+  '/admin/sitio/archivos': typeof AdminSitioArchivosIndexRoute
+  '/admin/sitio/configuracion': typeof AdminSitioConfiguracionIndexRoute
+  '/admin/sitio/noticias': typeof AdminSitioNoticiasIndexRoute
+  '/admin/sitio/publicaciones': typeof AdminSitioPublicacionesIndexRoute
+  '/admin/sitio/paginas/$paginaId/editar': typeof AdminSitioPaginasPaginaIdEditarRoute
+  '/admin/sitio/paginas/$paginaId/historial': typeof AdminSitioPaginasPaginaIdHistorialRoute
+  '/admin/sitio/paginas/$paginaId': typeof AdminSitioPaginasPaginaIdIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/admin': typeof AdminRouteRouteWithChildren
+  '/$': typeof SplatRoute
   '/aviso-privacidad': typeof AvisoPrivacidadRoute
+  '/buscar': typeof BuscarRoute
   '/derechos-arco': typeof DerechosArcoRoute
   '/login': typeof LoginRoute
   '/mi-cita': typeof MiCitaRoute
-  '/preguntas': typeof PreguntasRoute
-  '/propuesta-1': typeof Propuesta1Route
+  '/admin/sitio': typeof AdminSitioRouteRouteWithChildren
   '/admin/arco': typeof AdminArcoRoute
   '/admin/auditoria': typeof AdminAuditoriaRoute
   '/admin/citas': typeof AdminCitasRoute
@@ -295,25 +363,33 @@ export interface FileRoutesById {
   '/admin/donadores/$codigo': typeof AdminDonadoresCodigoRoute
   '/admin/contenido/': typeof AdminContenidoIndexRoute
   '/admin/donadores/': typeof AdminDonadoresIndexRoute
-  '/admin/contenido/$paginaId/versiones': typeof AdminContenidoPaginaIdVersionesRoute
+  '/admin/sitio/': typeof AdminSitioIndexRoute
   '/admin/contenido/aviso-privacidad/nueva': typeof AdminContenidoAvisoPrivacidadNuevaRoute
   '/admin/contenido/consentimiento/nueva': typeof AdminContenidoConsentimientoNuevaRoute
-  '/admin/contenido/$paginaId/': typeof AdminContenidoPaginaIdIndexRoute
+  '/admin/sitio/archivos/$archivoId': typeof AdminSitioArchivosArchivoIdRoute
+  '/admin/sitio/configuracion/editar': typeof AdminSitioConfiguracionEditarRoute
   '/admin/contenido/aviso-privacidad/': typeof AdminContenidoAvisoPrivacidadIndexRoute
   '/admin/contenido/consentimiento/': typeof AdminContenidoConsentimientoIndexRoute
-  '/admin/contenido/$paginaId/bloques/$bloqueId': typeof AdminContenidoPaginaIdBloquesBloqueIdRoute
+  '/admin/sitio/archivos/': typeof AdminSitioArchivosIndexRoute
+  '/admin/sitio/configuracion/': typeof AdminSitioConfiguracionIndexRoute
+  '/admin/sitio/noticias/': typeof AdminSitioNoticiasIndexRoute
+  '/admin/sitio/publicaciones/': typeof AdminSitioPublicacionesIndexRoute
+  '/admin/sitio/paginas/$paginaId/editar': typeof AdminSitioPaginasPaginaIdEditarRoute
+  '/admin/sitio/paginas/$paginaId/historial': typeof AdminSitioPaginasPaginaIdHistorialRoute
+  '/admin/sitio/paginas/$paginaId/': typeof AdminSitioPaginasPaginaIdIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
     | '/admin'
+    | '/$'
     | '/aviso-privacidad'
+    | '/buscar'
     | '/derechos-arco'
     | '/login'
     | '/mi-cita'
-    | '/preguntas'
-    | '/propuesta-1'
+    | '/admin/sitio'
     | '/admin/arco'
     | '/admin/auditoria'
     | '/admin/citas'
@@ -330,22 +406,29 @@ export interface FileRouteTypes {
     | '/admin/donadores/$codigo'
     | '/admin/contenido/'
     | '/admin/donadores/'
-    | '/admin/contenido/$paginaId/versiones'
+    | '/admin/sitio/'
     | '/admin/contenido/aviso-privacidad/nueva'
     | '/admin/contenido/consentimiento/nueva'
-    | '/admin/contenido/$paginaId/'
+    | '/admin/sitio/archivos/$archivoId'
+    | '/admin/sitio/configuracion/editar'
     | '/admin/contenido/aviso-privacidad/'
     | '/admin/contenido/consentimiento/'
-    | '/admin/contenido/$paginaId/bloques/$bloqueId'
+    | '/admin/sitio/archivos/'
+    | '/admin/sitio/configuracion/'
+    | '/admin/sitio/noticias/'
+    | '/admin/sitio/publicaciones/'
+    | '/admin/sitio/paginas/$paginaId/editar'
+    | '/admin/sitio/paginas/$paginaId/historial'
+    | '/admin/sitio/paginas/$paginaId/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/$'
     | '/aviso-privacidad'
+    | '/buscar'
     | '/derechos-arco'
     | '/login'
     | '/mi-cita'
-    | '/preguntas'
-    | '/propuesta-1'
     | '/admin/arco'
     | '/admin/auditoria'
     | '/admin/citas'
@@ -362,23 +445,31 @@ export interface FileRouteTypes {
     | '/admin/donadores/$codigo'
     | '/admin/contenido'
     | '/admin/donadores'
-    | '/admin/contenido/$paginaId/versiones'
+    | '/admin/sitio'
     | '/admin/contenido/aviso-privacidad/nueva'
     | '/admin/contenido/consentimiento/nueva'
-    | '/admin/contenido/$paginaId'
+    | '/admin/sitio/archivos/$archivoId'
+    | '/admin/sitio/configuracion/editar'
     | '/admin/contenido/aviso-privacidad'
     | '/admin/contenido/consentimiento'
-    | '/admin/contenido/$paginaId/bloques/$bloqueId'
+    | '/admin/sitio/archivos'
+    | '/admin/sitio/configuracion'
+    | '/admin/sitio/noticias'
+    | '/admin/sitio/publicaciones'
+    | '/admin/sitio/paginas/$paginaId/editar'
+    | '/admin/sitio/paginas/$paginaId/historial'
+    | '/admin/sitio/paginas/$paginaId'
   id:
     | '__root__'
     | '/'
     | '/admin'
+    | '/$'
     | '/aviso-privacidad'
+    | '/buscar'
     | '/derechos-arco'
     | '/login'
     | '/mi-cita'
-    | '/preguntas'
-    | '/propuesta-1'
+    | '/admin/sitio'
     | '/admin/arco'
     | '/admin/auditoria'
     | '/admin/citas'
@@ -395,24 +486,31 @@ export interface FileRouteTypes {
     | '/admin/donadores/$codigo'
     | '/admin/contenido/'
     | '/admin/donadores/'
-    | '/admin/contenido/$paginaId/versiones'
+    | '/admin/sitio/'
     | '/admin/contenido/aviso-privacidad/nueva'
     | '/admin/contenido/consentimiento/nueva'
-    | '/admin/contenido/$paginaId/'
+    | '/admin/sitio/archivos/$archivoId'
+    | '/admin/sitio/configuracion/editar'
     | '/admin/contenido/aviso-privacidad/'
     | '/admin/contenido/consentimiento/'
-    | '/admin/contenido/$paginaId/bloques/$bloqueId'
+    | '/admin/sitio/archivos/'
+    | '/admin/sitio/configuracion/'
+    | '/admin/sitio/noticias/'
+    | '/admin/sitio/publicaciones/'
+    | '/admin/sitio/paginas/$paginaId/editar'
+    | '/admin/sitio/paginas/$paginaId/historial'
+    | '/admin/sitio/paginas/$paginaId/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AdminRouteRoute: typeof AdminRouteRouteWithChildren
+  SplatRoute: typeof SplatRoute
   AvisoPrivacidadRoute: typeof AvisoPrivacidadRoute
+  BuscarRoute: typeof BuscarRoute
   DerechosArcoRoute: typeof DerechosArcoRoute
   LoginRoute: typeof LoginRoute
   MiCitaRoute: typeof MiCitaRoute
-  PreguntasRoute: typeof PreguntasRoute
-  Propuesta1Route: typeof Propuesta1Route
   RegistroEstatusRoute: typeof RegistroEstatusRoute
   RegistroIndexRoute: typeof RegistroIndexRoute
 }
@@ -424,6 +522,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/$': {
+      id: '/$'
+      path: '/$'
+      fullPath: '/$'
+      preLoaderRoute: typeof SplatRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/admin': {
@@ -438,6 +543,13 @@ declare module '@tanstack/react-router' {
       path: '/aviso-privacidad'
       fullPath: '/aviso-privacidad'
       preLoaderRoute: typeof AvisoPrivacidadRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/buscar': {
+      id: '/buscar'
+      path: '/buscar'
+      fullPath: '/buscar'
+      preLoaderRoute: typeof BuscarRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/derechos-arco': {
@@ -459,20 +571,6 @@ declare module '@tanstack/react-router' {
       path: '/mi-cita'
       fullPath: '/mi-cita'
       preLoaderRoute: typeof MiCitaRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/preguntas': {
-      id: '/preguntas'
-      path: '/preguntas'
-      fullPath: '/preguntas'
-      preLoaderRoute: typeof PreguntasRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/propuesta-1': {
-      id: '/propuesta-1'
-      path: '/propuesta-1'
-      fullPath: '/propuesta-1'
-      preLoaderRoute: typeof Propuesta1RouteImport
       parentRoute: typeof rootRouteImport
     }
     '/admin/': {
@@ -545,6 +643,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminRetencionRouteImport
       parentRoute: typeof AdminRouteRoute
     }
+    '/admin/sitio': {
+      id: '/admin/sitio'
+      path: '/sitio'
+      fullPath: '/admin/sitio'
+      preLoaderRoute: typeof AdminSitioRouteRouteImport
+      parentRoute: typeof AdminRouteRoute
+    }
     '/admin/usuarios': {
       id: '/admin/usuarios'
       path: '/usuarios'
@@ -587,19 +692,12 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminDonadoresCodigoRouteImport
       parentRoute: typeof AdminRouteRoute
     }
-    '/admin/contenido/$paginaId/': {
-      id: '/admin/contenido/$paginaId/'
-      path: '/contenido/$paginaId'
-      fullPath: '/admin/contenido/$paginaId/'
-      preLoaderRoute: typeof AdminContenidoPaginaIdIndexRouteImport
-      parentRoute: typeof AdminRouteRoute
-    }
-    '/admin/contenido/$paginaId/versiones': {
-      id: '/admin/contenido/$paginaId/versiones'
-      path: '/contenido/$paginaId/versiones'
-      fullPath: '/admin/contenido/$paginaId/versiones'
-      preLoaderRoute: typeof AdminContenidoPaginaIdVersionesRouteImport
-      parentRoute: typeof AdminRouteRoute
+    '/admin/sitio/': {
+      id: '/admin/sitio/'
+      path: '/'
+      fullPath: '/admin/sitio/'
+      preLoaderRoute: typeof AdminSitioIndexRouteImport
+      parentRoute: typeof AdminSitioRouteRoute
     }
     '/admin/contenido/aviso-privacidad/': {
       id: '/admin/contenido/aviso-privacidad/'
@@ -629,17 +727,105 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminContenidoConsentimientoNuevaRouteImport
       parentRoute: typeof AdminRouteRoute
     }
-    '/admin/contenido/$paginaId/bloques/$bloqueId': {
-      id: '/admin/contenido/$paginaId/bloques/$bloqueId'
-      path: '/contenido/$paginaId/bloques/$bloqueId'
-      fullPath: '/admin/contenido/$paginaId/bloques/$bloqueId'
-      preLoaderRoute: typeof AdminContenidoPaginaIdBloquesBloqueIdRouteImport
-      parentRoute: typeof AdminRouteRoute
+    '/admin/sitio/archivos/': {
+      id: '/admin/sitio/archivos/'
+      path: '/archivos'
+      fullPath: '/admin/sitio/archivos/'
+      preLoaderRoute: typeof AdminSitioArchivosIndexRouteImport
+      parentRoute: typeof AdminSitioRouteRoute
+    }
+    '/admin/sitio/archivos/$archivoId': {
+      id: '/admin/sitio/archivos/$archivoId'
+      path: '/archivos/$archivoId'
+      fullPath: '/admin/sitio/archivos/$archivoId'
+      preLoaderRoute: typeof AdminSitioArchivosArchivoIdRouteImport
+      parentRoute: typeof AdminSitioRouteRoute
+    }
+    '/admin/sitio/configuracion/': {
+      id: '/admin/sitio/configuracion/'
+      path: '/configuracion'
+      fullPath: '/admin/sitio/configuracion/'
+      preLoaderRoute: typeof AdminSitioConfiguracionIndexRouteImport
+      parentRoute: typeof AdminSitioRouteRoute
+    }
+    '/admin/sitio/configuracion/editar': {
+      id: '/admin/sitio/configuracion/editar'
+      path: '/configuracion/editar'
+      fullPath: '/admin/sitio/configuracion/editar'
+      preLoaderRoute: typeof AdminSitioConfiguracionEditarRouteImport
+      parentRoute: typeof AdminSitioRouteRoute
+    }
+    '/admin/sitio/noticias/': {
+      id: '/admin/sitio/noticias/'
+      path: '/noticias'
+      fullPath: '/admin/sitio/noticias/'
+      preLoaderRoute: typeof AdminSitioNoticiasIndexRouteImport
+      parentRoute: typeof AdminSitioRouteRoute
+    }
+    '/admin/sitio/publicaciones/': {
+      id: '/admin/sitio/publicaciones/'
+      path: '/publicaciones'
+      fullPath: '/admin/sitio/publicaciones/'
+      preLoaderRoute: typeof AdminSitioPublicacionesIndexRouteImport
+      parentRoute: typeof AdminSitioRouteRoute
+    }
+    '/admin/sitio/paginas/$paginaId/': {
+      id: '/admin/sitio/paginas/$paginaId/'
+      path: '/paginas/$paginaId'
+      fullPath: '/admin/sitio/paginas/$paginaId/'
+      preLoaderRoute: typeof AdminSitioPaginasPaginaIdIndexRouteImport
+      parentRoute: typeof AdminSitioRouteRoute
+    }
+    '/admin/sitio/paginas/$paginaId/editar': {
+      id: '/admin/sitio/paginas/$paginaId/editar'
+      path: '/paginas/$paginaId/editar'
+      fullPath: '/admin/sitio/paginas/$paginaId/editar'
+      preLoaderRoute: typeof AdminSitioPaginasPaginaIdEditarRouteImport
+      parentRoute: typeof AdminSitioRouteRoute
+    }
+    '/admin/sitio/paginas/$paginaId/historial': {
+      id: '/admin/sitio/paginas/$paginaId/historial'
+      path: '/paginas/$paginaId/historial'
+      fullPath: '/admin/sitio/paginas/$paginaId/historial'
+      preLoaderRoute: typeof AdminSitioPaginasPaginaIdHistorialRouteImport
+      parentRoute: typeof AdminSitioRouteRoute
     }
   }
 }
 
+interface AdminSitioRouteRouteChildren {
+  AdminSitioIndexRoute: typeof AdminSitioIndexRoute
+  AdminSitioArchivosArchivoIdRoute: typeof AdminSitioArchivosArchivoIdRoute
+  AdminSitioConfiguracionEditarRoute: typeof AdminSitioConfiguracionEditarRoute
+  AdminSitioArchivosIndexRoute: typeof AdminSitioArchivosIndexRoute
+  AdminSitioConfiguracionIndexRoute: typeof AdminSitioConfiguracionIndexRoute
+  AdminSitioNoticiasIndexRoute: typeof AdminSitioNoticiasIndexRoute
+  AdminSitioPublicacionesIndexRoute: typeof AdminSitioPublicacionesIndexRoute
+  AdminSitioPaginasPaginaIdEditarRoute: typeof AdminSitioPaginasPaginaIdEditarRoute
+  AdminSitioPaginasPaginaIdHistorialRoute: typeof AdminSitioPaginasPaginaIdHistorialRoute
+  AdminSitioPaginasPaginaIdIndexRoute: typeof AdminSitioPaginasPaginaIdIndexRoute
+}
+
+const AdminSitioRouteRouteChildren: AdminSitioRouteRouteChildren = {
+  AdminSitioIndexRoute: AdminSitioIndexRoute,
+  AdminSitioArchivosArchivoIdRoute: AdminSitioArchivosArchivoIdRoute,
+  AdminSitioConfiguracionEditarRoute: AdminSitioConfiguracionEditarRoute,
+  AdminSitioArchivosIndexRoute: AdminSitioArchivosIndexRoute,
+  AdminSitioConfiguracionIndexRoute: AdminSitioConfiguracionIndexRoute,
+  AdminSitioNoticiasIndexRoute: AdminSitioNoticiasIndexRoute,
+  AdminSitioPublicacionesIndexRoute: AdminSitioPublicacionesIndexRoute,
+  AdminSitioPaginasPaginaIdEditarRoute: AdminSitioPaginasPaginaIdEditarRoute,
+  AdminSitioPaginasPaginaIdHistorialRoute:
+    AdminSitioPaginasPaginaIdHistorialRoute,
+  AdminSitioPaginasPaginaIdIndexRoute: AdminSitioPaginasPaginaIdIndexRoute,
+}
+
+const AdminSitioRouteRouteWithChildren = AdminSitioRouteRoute._addFileChildren(
+  AdminSitioRouteRouteChildren,
+)
+
 interface AdminRouteRouteChildren {
+  AdminSitioRouteRoute: typeof AdminSitioRouteRouteWithChildren
   AdminArcoRoute: typeof AdminArcoRoute
   AdminAuditoriaRoute: typeof AdminAuditoriaRoute
   AdminCitasRoute: typeof AdminCitasRoute
@@ -654,16 +840,14 @@ interface AdminRouteRouteChildren {
   AdminDonadoresCodigoRoute: typeof AdminDonadoresCodigoRoute
   AdminContenidoIndexRoute: typeof AdminContenidoIndexRoute
   AdminDonadoresIndexRoute: typeof AdminDonadoresIndexRoute
-  AdminContenidoPaginaIdVersionesRoute: typeof AdminContenidoPaginaIdVersionesRoute
   AdminContenidoAvisoPrivacidadNuevaRoute: typeof AdminContenidoAvisoPrivacidadNuevaRoute
   AdminContenidoConsentimientoNuevaRoute: typeof AdminContenidoConsentimientoNuevaRoute
-  AdminContenidoPaginaIdIndexRoute: typeof AdminContenidoPaginaIdIndexRoute
   AdminContenidoAvisoPrivacidadIndexRoute: typeof AdminContenidoAvisoPrivacidadIndexRoute
   AdminContenidoConsentimientoIndexRoute: typeof AdminContenidoConsentimientoIndexRoute
-  AdminContenidoPaginaIdBloquesBloqueIdRoute: typeof AdminContenidoPaginaIdBloquesBloqueIdRoute
 }
 
 const AdminRouteRouteChildren: AdminRouteRouteChildren = {
+  AdminSitioRouteRoute: AdminSitioRouteRouteWithChildren,
   AdminArcoRoute: AdminArcoRoute,
   AdminAuditoriaRoute: AdminAuditoriaRoute,
   AdminCitasRoute: AdminCitasRoute,
@@ -678,18 +862,14 @@ const AdminRouteRouteChildren: AdminRouteRouteChildren = {
   AdminDonadoresCodigoRoute: AdminDonadoresCodigoRoute,
   AdminContenidoIndexRoute: AdminContenidoIndexRoute,
   AdminDonadoresIndexRoute: AdminDonadoresIndexRoute,
-  AdminContenidoPaginaIdVersionesRoute: AdminContenidoPaginaIdVersionesRoute,
   AdminContenidoAvisoPrivacidadNuevaRoute:
     AdminContenidoAvisoPrivacidadNuevaRoute,
   AdminContenidoConsentimientoNuevaRoute:
     AdminContenidoConsentimientoNuevaRoute,
-  AdminContenidoPaginaIdIndexRoute: AdminContenidoPaginaIdIndexRoute,
   AdminContenidoAvisoPrivacidadIndexRoute:
     AdminContenidoAvisoPrivacidadIndexRoute,
   AdminContenidoConsentimientoIndexRoute:
     AdminContenidoConsentimientoIndexRoute,
-  AdminContenidoPaginaIdBloquesBloqueIdRoute:
-    AdminContenidoPaginaIdBloquesBloqueIdRoute,
 }
 
 const AdminRouteRouteWithChildren = AdminRouteRoute._addFileChildren(
@@ -699,12 +879,12 @@ const AdminRouteRouteWithChildren = AdminRouteRoute._addFileChildren(
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AdminRouteRoute: AdminRouteRouteWithChildren,
+  SplatRoute: SplatRoute,
   AvisoPrivacidadRoute: AvisoPrivacidadRoute,
+  BuscarRoute: BuscarRoute,
   DerechosArcoRoute: DerechosArcoRoute,
   LoginRoute: LoginRoute,
   MiCitaRoute: MiCitaRoute,
-  PreguntasRoute: PreguntasRoute,
-  Propuesta1Route: Propuesta1Route,
   RegistroEstatusRoute: RegistroEstatusRoute,
   RegistroIndexRoute: RegistroIndexRoute,
 }

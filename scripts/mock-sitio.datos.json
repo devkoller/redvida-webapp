@@ -1,0 +1,2040 @@
+{
+ "inicio": [
+  {
+   "id": "3e884a3f03034dee",
+   "tipo": "hero",
+   "antetitulo": "Registro público de donadores · Jalisco",
+   "titulo": "Sé la coincidencia que alguien está esperando",
+   "subtitulo": "En algún hospital de este estado hay una persona cuya única cura es una célula que tú tienes. No hace falta que la conozcas. Hace falta que estés en la lista. Gratuito · Voluntario · Puedes retirarte cuando quieras",
+   "imagen": {
+    "archivoId": 1
+   },
+   "alineacion": "izquierda",
+   "acciones": [
+    {
+     "id": "0485f0d37ec04aac",
+     "texto": "Registrarme como donador",
+     "enlace": {
+      "tipo": "ruta",
+      "ruta": "/registro"
+     }
+    }
+   ]
+  },
+  {
+   "id": "02c0fc4f09414659",
+   "tipo": "titulo",
+   "texto": "Donar células madre no es dar algo que te falte después.",
+   "subtitulo": "Tu cuerpo repone lo donado en unas semanas. La persona que lo recibe vive.",
+   "nivel": "h2",
+   "alineacion": "centro"
+  },
+  {
+   "id": "a4ff87d553184481",
+   "tipo": "titulo",
+   "texto": "Un registro público de donadores voluntarios",
+   "nivel": "h2",
+   "alineacion": "izquierda"
+  },
+  {
+   "id": "2d07bc3f7db24804",
+   "tipo": "texto",
+   "contenido": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "RedVida es el padrón estatal de personas dispuestas a donar células madre hematopoyéticas en Jalisco."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Registrarte no es donar"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Es entrar en una lista. Si algún día tu perfil coincide con el de un paciente, el equipo clínico podrá encontrarte y preguntarte. Puedes decir que sí entonces, o no."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Por qué hace falta que exista"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Sin registro, encontrar un donador compatible depende de la familia y de la suerte. Con registro, depende de cuánta gente se apuntó antes. Es la diferencia entre esperar y buscar."
+       }
+      ]
+     }
+    ]
+   },
+   "ancho": "lectura"
+  },
+  {
+   "id": "5741cdbd251f4a14",
+   "tipo": "titulo",
+   "texto": "La fábrica de tu sangre",
+   "nivel": "h2",
+   "alineacion": "izquierda"
+  },
+  {
+   "id": "99cfc28037a64ebf",
+   "tipo": "texto",
+   "contenido": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Las células madre hematopoyéticas viven en tu médula ósea y fabrican, todos los días, las tres cosas de las que está hecha tu sangre."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Qué producen"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Glóbulos rojos, que llevan oxígeno. Glóbulos blancos, que te defienden. Plaquetas, que cierran las heridas. Cientos de miles de millones cada día, sin que te enteres."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Qué pasa cuando esa fábrica falla"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "En una leucemia, la médula produce células defectuosas y deja de producir las sanas. La quimioterapia puede vaciarla, pero luego hay que volver a llenarla: ahí entra un donador. Sus células repueblan la médula y vuelven a fabricar sangre sana."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Para qué enfermedades sirve"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "El trasplante de células progenitoras hematopoyéticas es el único tratamiento curativo disponible para leucemias agudas y crónicas, linfomas, síndromes mielodisplásicos, aplasia medular severa e inmunodeficiencias congénitas."
+       }
+      ]
+     }
+    ]
+   },
+   "ancho": "lectura"
+  },
+  {
+   "id": "24bc2d3a3e9c4d7e",
+   "tipo": "titulo",
+   "texto": "El problema, en tres números",
+   "nivel": "h2",
+   "alineacion": "izquierda"
+  },
+  {
+   "id": "84805602004b4010",
+   "tipo": "texto",
+   "contenido": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Ninguno de los tres se arregla con dinero. Se arreglan con gente registrada."
+       }
+      ]
+     }
+    ]
+   },
+   "ancho": "lectura"
+  },
+  {
+   "id": "c9228f71cb654975",
+   "tipo": "cifras",
+   "elementos": [
+    {
+     "id": "bc22a15c1f444528",
+     "valor": "30 %",
+     "etiqueta": "de los pacientes encuentra un donador compatible entre sus hermanos"
+    },
+    {
+     "id": "0b860a5cf0d74477",
+     "valor": "70 %",
+     "etiqueta": "depende de que un desconocido se haya registrado antes que él"
+    },
+    {
+     "id": "827e98796ee0477c",
+     "valor": "~2 000",
+     "etiqueta": "trasplantes se estiman necesarios cada año en México"
+    }
+   ]
+  },
+  {
+   "id": "2342df69a5004bcb",
+   "tipo": "titulo",
+   "texto": "Diez marcadores tienen que encajar",
+   "nivel": "h2",
+   "alineacion": "izquierda"
+  },
+  {
+   "id": "8f49e1dd76374d9e",
+   "tipo": "texto",
+   "contenido": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "No la decide el tipo de sangre, sino el sistema HLA: los marcadores con los que tu cuerpo distingue lo propio de lo ajeno."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "El sistema más variable que tenemos"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Es la región más variable del genoma humano: se conocen decenas de miles de variantes. Heredas la mitad de cada progenitor, y esa combinación es casi una firma."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Qué significa un 10/10"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Se evalúan cinco pares de marcadores. Que los diez coincidan es el estándar entre personas no emparentadas; cada desacuerdo sube el riesgo de rechazo."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Por eso hacen falta muchos"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Coincidir entre desconocidos es improbable, y deja de serlo cuando el padrón es grande. Un registro no busca al donador perfecto: hace probable que exista."
+       }
+      ]
+     }
+    ]
+   },
+   "ancho": "lectura"
+  },
+  {
+   "id": "ef860f879eff4439",
+   "tipo": "titulo",
+   "texto": "Del registro al trasplante",
+   "nivel": "h2",
+   "alineacion": "izquierda"
+  },
+  {
+   "id": "4c1301f0f4c04f77",
+   "tipo": "texto",
+   "contenido": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Cuatro pasos. Solo el segundo es presencial, y dura menos que un café."
+       }
+      ]
+     }
+    ]
+   },
+   "ancho": "lectura"
+  },
+  {
+   "id": "ba7013ea349d4829",
+   "tipo": "cronologia",
+   "elementos": [
+    {
+     "id": "f30926759c414d8c",
+     "fecha": "Paso 1",
+     "titulo": "Te registras en línea",
+     "texto": "Tus datos y tu consentimiento informado. Con tu CURP y un correo basta."
+    },
+    {
+     "id": "2a3b9ae449724eb9",
+     "fecha": "Paso 2",
+     "titulo": "Das una muestra",
+     "texto": "Un hisopo por dentro de la mejilla. Sin agujas, sin ayuno, sin análisis de sangre."
+    },
+    {
+     "id": "847826edf69f4287",
+     "fecha": "Paso 3",
+     "titulo": "Entras al padrón",
+     "texto": "El laboratorio determina tu perfil HLA y lo guarda bajo un código, separado de tu nombre."
+    },
+    {
+     "id": "c2ddc8a0be734ea8",
+     "fecha": "Paso 4",
+     "titulo": "Si coincides, te buscamos",
+     "texto": "Puede ser en un mes, en diez años o nunca. Las tres cosas están bien."
+    }
+   ]
+  },
+  {
+   "id": "1a800636db774fe9",
+   "tipo": "titulo",
+   "texto": "Cómo es donar, de verdad",
+   "nivel": "h2",
+   "alineacion": "izquierda"
+  },
+  {
+   "id": "ee460f05dd1e41e9",
+   "tipo": "texto",
+   "contenido": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Casi todo lo que da miedo de donar viene de una imagen antigua: una aguja enorme en la columna. Hoy la mayoría de las donaciones no se parecen a eso."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "95 % de los casos: por la vena"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Unos días de medicamento hacen que tus células madre pasen de la médula a la sangre. Después, una máquina las separa y te devuelve el resto: como donar plaquetas. Sales caminando el mismo día."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "5 % de los casos: punción de médula"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Cuando el paciente lo requiere, se extrae del hueso de la cadera con anestesia general. Es ambulatoria; las molestias duran unos días."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Tu cuerpo se repone"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Lo donado se regenera en pocas semanas. No te quedas con menos defensas ni con menos sangre de la que necesitas."
+       }
+      ]
+     }
+    ]
+   },
+   "ancho": "lectura"
+  },
+  {
+   "id": "17d1ff1a15524a1a",
+   "tipo": "titulo",
+   "texto": "Los requisitos son pocos",
+   "nivel": "h2",
+   "alineacion": "izquierda"
+  },
+  {
+   "id": "124cd4c4917144c4",
+   "tipo": "texto",
+   "contenido": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Si cumples estos cuatro, ya puedes entrar al padrón hoy mismo."
+       }
+      ]
+     },
+     {
+      "type": "bulletList",
+      "content": [
+       {
+        "type": "listItem",
+        "content": [
+         {
+          "type": "paragraph",
+          "content": [
+           {
+            "type": "text",
+            "text": "Tener entre 18 y 35 años cumplidos."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "listItem",
+        "content": [
+         {
+          "type": "paragraph",
+          "content": [
+           {
+            "type": "text",
+            "text": "Gozar de buena salud general, sin enfermedades hematológicas ni oncológicas."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "listItem",
+        "content": [
+         {
+          "type": "paragraph",
+          "content": [
+           {
+            "type": "text",
+            "text": "No vivir con VIH ni con hepatitis B o C."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "listItem",
+        "content": [
+         {
+          "type": "paragraph",
+          "content": [
+           {
+            "type": "text",
+            "text": "Estar dispuesto a donar a quien lo necesite, sea quien sea."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "El cuestionario de elegibilidad al final del registro confirma el resto. Toma menos de dos minutos.",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "ancho": "lectura"
+  },
+  {
+   "id": "8d093ba1a2214ae7",
+   "tipo": "seccion",
+   "titulo": "Cuatro dudas, cuatro respuestas",
+   "fondo": "ninguno",
+   "espaciado": "normal",
+   "columnas": [
+    {
+     "id": "1b18b3824f044aca",
+     "ancho": 3,
+     "alineacion": "arriba",
+     "estilo": "tarjeta",
+     "bloques": [
+      {
+       "id": "75f5cecbe8014c98",
+       "tipo": "texto",
+       "contenido": {
+        "type": "doc",
+        "content": [
+         {
+          "type": "heading",
+          "attrs": {
+           "level": 3
+          },
+          "content": [
+           {
+            "type": "text",
+            "text": "¿Me va a doler?"
+           }
+          ]
+         },
+         {
+          "type": "paragraph",
+          "content": [
+           {
+            "type": "text",
+            "text": "Registrarte, no: es un hisopo bucal. Y si algún día donas, en 19 de cada 20 casos es por vía intravenosa, sin cirugía."
+           }
+          ]
+         }
+        ]
+       },
+       "ancho": "lectura"
+      }
+     ]
+    },
+    {
+     "id": "8357c174697f4129",
+     "ancho": 3,
+     "alineacion": "arriba",
+     "estilo": "tarjeta",
+     "bloques": [
+      {
+       "id": "6d013bc392da404f",
+       "tipo": "texto",
+       "contenido": {
+        "type": "doc",
+        "content": [
+         {
+          "type": "heading",
+          "attrs": {
+           "level": 3
+          },
+          "content": [
+           {
+            "type": "text",
+            "text": "¿Cuesta algo?"
+           }
+          ]
+         },
+         {
+          "type": "paragraph",
+          "content": [
+           {
+            "type": "text",
+            "text": "Nada, en ninguna dirección. La Ley General de Salud prohíbe cualquier pago por donar tejidos."
+           }
+          ]
+         }
+        ]
+       },
+       "ancho": "lectura"
+      }
+     ]
+    },
+    {
+     "id": "a066459c94a743ac",
+     "ancho": 3,
+     "alineacion": "arriba",
+     "estilo": "tarjeta",
+     "bloques": [
+      {
+       "id": "b093182e698d47ea",
+       "tipo": "texto",
+       "contenido": {
+        "type": "doc",
+        "content": [
+         {
+          "type": "heading",
+          "attrs": {
+           "level": 3
+          },
+          "content": [
+           {
+            "type": "text",
+            "text": "¿Puedo arrepentirme?"
+           }
+          ]
+         },
+         {
+          "type": "paragraph",
+          "content": [
+           {
+            "type": "text",
+            "text": "En cualquier momento y sin explicar por qué. Tus datos se bloquean y sales de las búsquedas de inmediato."
+           }
+          ]
+         }
+        ]
+       },
+       "ancho": "lectura"
+      }
+     ]
+    },
+    {
+     "id": "5a5da381d98a4795",
+     "ancho": 3,
+     "alineacion": "arriba",
+     "estilo": "tarjeta",
+     "bloques": [
+      {
+       "id": "7159c8c0c34948fa",
+       "tipo": "texto",
+       "contenido": {
+        "type": "doc",
+        "content": [
+         {
+          "type": "heading",
+          "attrs": {
+           "level": 3
+          },
+          "content": [
+           {
+            "type": "text",
+            "text": "¿Voy a saber a quién ayudé?"
+           }
+          ]
+         },
+         {
+          "type": "paragraph",
+          "content": [
+           {
+            "type": "text",
+            "text": "Es anónima en ambos sentidos. Solo si las dos partes quieren, puede haber contacto tiempo después."
+           }
+          ]
+         }
+        ]
+       },
+       "ancho": "lectura"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cafb8c02c06145ac",
+   "tipo": "titulo",
+   "texto": "Tu genética y tu nombre no viven juntos",
+   "nivel": "h2",
+   "alineacion": "izquierda"
+  },
+  {
+   "id": "fee2f27255334876",
+   "tipo": "texto",
+   "contenido": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Un perfil genético es un dato personal sensible. El sistema está construido para que no se pueda cruzar con tu identidad por accidente."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Un código, no un nombre"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Al registrarte se te asigna un código opaco. Tu perfil HLA se guarda bajo él, en una tabla sin tu nombre, tu CURP ni tu domicilio."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Las búsquedas devuelven códigos"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "El sistema responde con códigos. Saber quién hay detrás de uno exige un permiso específico y una justificación escrita, y queda registrado."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Tus derechos siguen siendo tuyos"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Puedes acceder a tus datos, corregirlos, cancelarlos u oponerte a su tratamiento en cualquier momento. Y revocar tu consentimiento sin dar explicaciones."
+       }
+      ]
+     }
+    ]
+   },
+   "ancho": "lectura"
+  },
+  {
+   "id": "0a0504056ffb4956",
+   "tipo": "titulo",
+   "texto": "Ahora mismo alguien está esperando",
+   "subtitulo": "No sabe tu nombre. No sabe dónde vives. Solo necesita que diez marcadores de su sangre coincidan con los de la tuya.",
+   "nivel": "h2",
+   "alineacion": "centro"
+  },
+  {
+   "id": "5e243fd7bf924453",
+   "tipo": "destacado",
+   "variante": "marca",
+   "icono": "corazon",
+   "titulo": "Tres minutos hoy. Una vida entera para alguien más.",
+   "texto": "Solo necesitas tu CURP y un correo electrónico. Puedes retirarte del registro cuando quieras, sin dar explicaciones.",
+   "boton": {
+    "texto": "Registrarme como donador",
+    "enlace": {
+     "tipo": "ruta",
+     "ruta": "/registro"
+    }
+   }
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "ba11d09657e04923",
+   "tipo": "acordeon",
+   "titulo": "Preguntas frecuentes",
+   "elementos": [
+    {
+     "id": "427976ea355642c3",
+     "titulo": "¿Quién puede registrarse como donador?",
+     "contenido": {
+      "type": "doc",
+      "content": [
+       {
+        "type": "paragraph",
+        "content": [
+         {
+          "type": "text",
+          "text": "Cualquier persona de entre 18 y 35 años, con buena salud general y con la disposición de donar células progenitoras o médula ósea para cualquier paciente compatible."
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "d295c40ee9614e4d",
+     "titulo": "¿La donación tiene riesgos para mi salud?",
+     "contenido": {
+      "type": "doc",
+      "content": [
+       {
+        "type": "paragraph",
+        "content": [
+         {
+          "type": "text",
+          "text": "La mayoría de las donaciones se realizan por aféresis, un procedimiento ambulatorio sin cirugía ni anestesia. Un equipo médico evalúa tu salud antes de cualquier donación real, precisamente para que no represente un riesgo para ti."
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "b3491bc333c9476b",
+     "titulo": "¿Cuánto tiempo toma el proceso de registro?",
+     "contenido": {
+      "type": "doc",
+      "content": [
+       {
+        "type": "paragraph",
+        "content": [
+         {
+          "type": "text",
+          "text": "Registrarte toma alrededor de tres minutos: tus datos, la verificación de tu correo y un cuestionario de salud. La toma de muestra, cuando corresponda, es un trámite aparte."
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "fa2a9494a23f4f83",
+     "titulo": "¿La donación tiene algún costo para mí?",
+     "contenido": {
+      "type": "doc",
+      "content": [
+       {
+        "type": "paragraph",
+        "content": [
+         {
+          "type": "text",
+          "text": "No. Registrarte, la toma de muestra y la tipificación no tienen costo para ti. La Ley General de Salud prohíbe además que se pague por donar: la donación es siempre altruista."
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "primeraAbierta": false
+  }
+ ],
+ "narrativa": [
+  {
+   "id": "e6821d34bf884e6f",
+   "tipo": "hero",
+   "antetitulo": "Registro público de donadores · Jalisco",
+   "titulo": "Sé la coincidencia que alguien está esperando",
+   "subtitulo": "En algún hospital de este estado hay una persona cuya única cura es una célula que tú tienes. No hace falta que la conozcas. Hace falta que estés en la lista.",
+   "nota": "Gratuito · Voluntario · Puedes retirarte cuando quieras",
+   "alineacion": "izquierda",
+   "acciones": [
+    {
+     "id": "c8f0ef4977174d25",
+     "texto": "Registrarme como donador",
+     "enlace": {
+      "tipo": "ruta",
+      "ruta": "/registro"
+     }
+    }
+   ]
+  },
+  {
+   "id": "7d0f75ab64274213",
+   "tipo": "titulo",
+   "texto": "Donar células madre no es dar algo que te falte después.",
+   "subtitulo": "Tu cuerpo repone lo donado en unas semanas. La persona que lo recibe vive.",
+   "nivel": "h2",
+   "alineacion": "centro"
+  },
+  {
+   "id": "54a1d84795a74a02",
+   "tipo": "texto",
+   "contenido": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 2
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Un registro público de donadores voluntarios"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "RedVida es el padrón estatal de personas dispuestas a donar células madre hematopoyéticas en Jalisco."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Registrarte no es donar"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Es entrar en una lista. Si algún día tu perfil coincide con el de un paciente, el equipo clínico podrá encontrarte y preguntarte. Puedes decir que sí entonces, o no."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Por qué hace falta que exista"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Sin registro, encontrar un donador compatible depende de la familia y de la suerte. Con registro, depende de cuánta gente se apuntó antes. Es la diferencia entre esperar y buscar."
+       }
+      ]
+     }
+    ]
+   },
+   "ancho": "lectura"
+  },
+  {
+   "id": "5e9f61abce304653",
+   "tipo": "texto",
+   "contenido": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 2
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "La fábrica de tu sangre"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Las células madre hematopoyéticas viven en tu médula ósea y fabrican, todos los días, las tres cosas de las que está hecha tu sangre."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Qué producen"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Glóbulos rojos, que llevan oxígeno. Glóbulos blancos, que te defienden. Plaquetas, que cierran las heridas. Cientos de miles de millones cada día, sin que te enteres."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Qué pasa cuando esa fábrica falla"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "En una leucemia, la médula produce células defectuosas y deja de producir las sanas. La quimioterapia puede vaciarla, pero luego hay que volver a llenarla: ahí entra un donador. Sus células repueblan la médula y vuelven a fabricar sangre sana."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Para qué enfermedades sirve"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "El trasplante de células progenitoras hematopoyéticas es el único tratamiento curativo disponible para leucemias agudas y crónicas, linfomas, síndromes mielodisplásicos, aplasia medular severa e inmunodeficiencias congénitas."
+       }
+      ]
+     }
+    ]
+   },
+   "ancho": "lectura"
+  },
+  {
+   "id": "53e8e30cb5094d4d",
+   "tipo": "cifras",
+   "titulo": "El problema, en tres números",
+   "subtitulo": "Ninguno de los tres se arregla con dinero. Se arreglan con gente registrada.",
+   "elementos": [
+    {
+     "id": "a12a017744124ccd",
+     "valor": "30 %",
+     "etiqueta": "de los pacientes encuentra un donador compatible entre sus hermanos"
+    },
+    {
+     "id": "828ee16bdfb34a90",
+     "valor": "70 %",
+     "etiqueta": "depende de que un desconocido se haya registrado antes que él"
+    },
+    {
+     "id": "d161f17cd1b74b8b",
+     "valor": "~2 000",
+     "etiqueta": "trasplantes se estiman necesarios cada año en México"
+    }
+   ]
+  },
+  {
+   "id": "c13a84abac8c4d4b",
+   "tipo": "texto",
+   "contenido": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 2
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Diez marcadores tienen que encajar"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "No la decide el tipo de sangre, sino el sistema HLA: los marcadores con los que tu cuerpo distingue lo propio de lo ajeno."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "El sistema más variable que tenemos"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Es la región más variable del genoma humano: se conocen decenas de miles de variantes. Heredas la mitad de cada progenitor, y esa combinación es casi una firma."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Qué significa un 10/10"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Se evalúan cinco pares de marcadores. Que los diez coincidan es el estándar entre personas no emparentadas; cada desacuerdo sube el riesgo de rechazo."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Por eso hacen falta muchos"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Coincidir entre desconocidos es improbable, y deja de serlo cuando el padrón es grande. Un registro no busca al donador perfecto: hace probable que exista."
+       }
+      ]
+     }
+    ]
+   },
+   "ancho": "lectura"
+  },
+  {
+   "id": "a8335363a7ef4563",
+   "tipo": "cronologia",
+   "titulo": "Del registro al trasplante",
+   "subtitulo": "Cuatro pasos. Solo el segundo es presencial, y dura menos que un café.",
+   "elementos": [
+    {
+     "id": "6cc2dd6a11ee4b54",
+     "fecha": "Paso 1",
+     "titulo": "Te registras en línea",
+     "texto": "Tus datos y tu consentimiento informado. Con tu CURP y un correo basta."
+    },
+    {
+     "id": "84ac9efbab7b49a7",
+     "fecha": "Paso 2",
+     "titulo": "Das una muestra",
+     "texto": "Un hisopo por dentro de la mejilla. Sin agujas, sin ayuno, sin análisis de sangre."
+    },
+    {
+     "id": "c98ee8e6812d466e",
+     "fecha": "Paso 3",
+     "titulo": "Entras al padrón",
+     "texto": "El laboratorio determina tu perfil HLA y lo guarda bajo un código, separado de tu nombre."
+    },
+    {
+     "id": "2986bfb8db274075",
+     "fecha": "Paso 4",
+     "titulo": "Si coincides, te buscamos",
+     "texto": "Puede ser en un mes, en diez años o nunca. Las tres cosas están bien."
+    }
+   ]
+  },
+  {
+   "id": "dd8d01f3cb3d42a6",
+   "tipo": "texto",
+   "contenido": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 2
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Cómo es donar, de verdad"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Casi todo lo que da miedo de donar viene de una imagen antigua: una aguja enorme en la columna. Hoy la mayoría de las donaciones no se parecen a eso."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "95 % de los casos: por la vena"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Unos días de medicamento hacen que tus células madre pasen de la médula a la sangre. Después, una máquina las separa y te devuelve el resto: como donar plaquetas. Sales caminando el mismo día."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "5 % de los casos: punción de médula"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Cuando el paciente lo requiere, se extrae del hueso de la cadera con anestesia general. Es ambulatoria; las molestias duran unos días."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Tu cuerpo se repone"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Lo donado se regenera en pocas semanas. No te quedas con menos defensas ni con menos sangre de la que necesitas."
+       }
+      ]
+     }
+    ]
+   },
+   "ancho": "lectura"
+  },
+  {
+   "id": "ae5865ab28b74087",
+   "tipo": "texto",
+   "contenido": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 2
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Los requisitos son pocos"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Si cumples estos cuatro, ya puedes entrar al padrón hoy mismo."
+       }
+      ]
+     },
+     {
+      "type": "bulletList",
+      "content": [
+       {
+        "type": "listItem",
+        "content": [
+         {
+          "type": "paragraph",
+          "content": [
+           {
+            "type": "text",
+            "text": "Tener entre 18 y 35 años cumplidos."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "listItem",
+        "content": [
+         {
+          "type": "paragraph",
+          "content": [
+           {
+            "type": "text",
+            "text": "Gozar de buena salud general, sin enfermedades hematológicas ni oncológicas."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "listItem",
+        "content": [
+         {
+          "type": "paragraph",
+          "content": [
+           {
+            "type": "text",
+            "text": "No vivir con VIH ni con hepatitis B o C."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "listItem",
+        "content": [
+         {
+          "type": "paragraph",
+          "content": [
+           {
+            "type": "text",
+            "text": "Estar dispuesto a donar a quien lo necesite, sea quien sea."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "El cuestionario de elegibilidad al final del registro confirma el resto. Toma menos de dos minutos."
+       }
+      ]
+     }
+    ]
+   },
+   "ancho": "lectura"
+  },
+  {
+   "id": "41031522669f480a",
+   "tipo": "acordeon",
+   "titulo": "Cuatro dudas, cuatro respuestas",
+   "elementos": [
+    {
+     "id": "2924f0f63cb34481",
+     "titulo": "¿Me va a doler?",
+     "contenido": {
+      "type": "doc",
+      "content": [
+       {
+        "type": "paragraph",
+        "content": [
+         {
+          "type": "text",
+          "text": "Registrarte, no: es un hisopo bucal. Y si algún día donas, en 19 de cada 20 casos es por vía intravenosa, sin cirugía."
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "2ea373da324d4f40",
+     "titulo": "¿Cuesta algo?",
+     "contenido": {
+      "type": "doc",
+      "content": [
+       {
+        "type": "paragraph",
+        "content": [
+         {
+          "type": "text",
+          "text": "Nada, en ninguna dirección. La Ley General de Salud prohíbe cualquier pago por donar tejidos."
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "e49ea237db614034",
+     "titulo": "¿Puedo arrepentirme?",
+     "contenido": {
+      "type": "doc",
+      "content": [
+       {
+        "type": "paragraph",
+        "content": [
+         {
+          "type": "text",
+          "text": "En cualquier momento y sin explicar por qué. Tus datos se bloquean y sales de las búsquedas de inmediato."
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "67bcacc93cf24098",
+     "titulo": "¿Voy a saber a quién ayudé?",
+     "contenido": {
+      "type": "doc",
+      "content": [
+       {
+        "type": "paragraph",
+        "content": [
+         {
+          "type": "text",
+          "text": "Es anónima en ambos sentidos. Solo si las dos partes quieren, puede haber contacto tiempo después."
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "primeraAbierta": false
+  },
+  {
+   "id": "43e335a00e124810",
+   "tipo": "texto",
+   "contenido": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 2
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Tu genética y tu nombre no viven juntos"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Un perfil genético es un dato personal sensible. El sistema está construido para que no se pueda cruzar con tu identidad por accidente."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Un código, no un nombre"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Al registrarte se te asigna un código opaco. Tu perfil HLA se guarda bajo él, en una tabla sin tu nombre, tu CURP ni tu domicilio."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Las búsquedas devuelven códigos"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "El sistema responde con códigos. Saber quién hay detrás de uno exige un permiso específico y una justificación escrita, y queda registrado."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 3
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Tus derechos siguen siendo tuyos"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Puedes acceder a tus datos, corregirlos, cancelarlos u oponerte a su tratamiento en cualquier momento. Y revocar tu consentimiento sin dar explicaciones."
+       }
+      ]
+     }
+    ]
+   },
+   "ancho": "lectura"
+  },
+  {
+   "id": "5ef8451656e14b89",
+   "tipo": "titulo",
+   "texto": "Ahora mismo alguien está esperando",
+   "subtitulo": "No sabe tu nombre. No sabe dónde vives. Solo necesita que diez marcadores de su sangre coincidan con los de la tuya.",
+   "nivel": "h2",
+   "alineacion": "centro"
+  },
+  {
+   "id": "e0acf1d31fe44012",
+   "tipo": "destacado",
+   "variante": "marca",
+   "icono": "corazon",
+   "titulo": "Tres minutos hoy. Una vida entera para alguien más.",
+   "texto": "Solo necesitas tu CURP y un correo electrónico.",
+   "nota": "Puedes retirarte del registro cuando quieras, sin dar explicaciones.",
+   "boton": {
+    "texto": "Registrarme como donador",
+    "enlace": {
+     "tipo": "ruta",
+     "ruta": "/registro"
+    }
+   }
+  }
+ ],
+ "quienesSomos": [
+  {
+   "id": "009d80abeafa460c",
+   "tipo": "hero",
+   "antetitulo": "Quiénes somos",
+   "titulo": "Un registro de Jalisco para quien espera un trasplante",
+   "subtitulo": "RedVida es el Registro Público de Donadores Voluntarios de Células Madre Hematopoyéticas de Jalisco: personas que aceptan ser buscadas si algún día son compatibles con un paciente.",
+   "alineacion": "izquierda",
+   "acciones": [
+    {
+     "id": "f88bcbfb6e9644cc",
+     "texto": "Registrarme como donador",
+     "enlace": {
+      "tipo": "ruta",
+      "ruta": "/registro"
+     }
+    },
+    {
+     "id": "7d171f55ee3c42ff",
+     "texto": "Cómo funciona",
+     "enlace": {
+      "tipo": "ruta",
+      "ruta": "/mas-informacion"
+     }
+    }
+   ]
+  },
+  {
+   "id": "e40f4c2d96cc49a4",
+   "tipo": "texto",
+   "contenido": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 2
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Qué es RedVida"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Una plataforma donde una persona se registra como "
+       },
+       {
+        "type": "text",
+        "text": "donador voluntario",
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": ", se le tipifica su perfil HLA a partir de una muestra y, cuando un paciente necesita un trasplante, el equipo clínico busca a quién es compatible."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Solo alrededor de 3 de cada 10 pacientes encuentran un donador compatible entre sus hermanos. Los demás dependen de registros de personas que no conocen. Cada persona que se suma aumenta la probabilidad de que alguien encuentre su coincidencia."
+       }
+      ]
+     }
+    ]
+   },
+   "ancho": "lectura"
+  },
+  {
+   "id": "4c23df0d2a9e4354",
+   "tipo": "cifras",
+   "titulo": "Por qué existe",
+   "subtitulo": "Cifras de referencia del proyecto.",
+   "elementos": [
+    {
+     "id": "f1d152827bf04321",
+     "valor": "30 %",
+     "etiqueta": "encuentra donador entre sus hermanos"
+    },
+    {
+     "id": "3077641f1aa6413b",
+     "valor": "70 %",
+     "etiqueta": "depende de un donador no emparentado"
+    },
+    {
+     "id": "7700d9ec639f405c",
+     "valor": "~2 000",
+     "etiqueta": "trasplantes necesarios al año en México"
+    }
+   ]
+  },
+  {
+   "id": "11740cac1bf84a77",
+   "tipo": "seccion",
+   "titulo": "Nuestros compromisos",
+   "fondo": "suave",
+   "espaciado": "normal",
+   "columnas": [
+    {
+     "id": "1063e06202214626",
+     "ancho": 4,
+     "alineacion": "arriba",
+     "estilo": "tarjeta",
+     "bloques": [
+      {
+       "id": "f999ccbf42fd44ce",
+       "tipo": "texto",
+       "contenido": {
+        "type": "doc",
+        "content": [
+         {
+          "type": "heading",
+          "attrs": {
+           "level": 3
+          },
+          "content": [
+           {
+            "type": "text",
+            "text": "Tu identidad y tu genética, separadas"
+           }
+          ]
+         },
+         {
+          "type": "paragraph",
+          "content": [
+           {
+            "type": "text",
+            "text": "Una búsqueda de compatibilidad devuelve códigos, nunca nombres. Revelar quién es un donador exige un permiso especial, una justificación y queda registrado."
+           }
+          ]
+         }
+        ]
+       },
+       "ancho": "lectura"
+      }
+     ]
+    },
+    {
+     "id": "04d8451f02434256",
+     "ancho": 4,
+     "alineacion": "arriba",
+     "estilo": "tarjeta",
+     "bloques": [
+      {
+       "id": "dfe72f9613014e33",
+       "tipo": "texto",
+       "contenido": {
+        "type": "doc",
+        "content": [
+         {
+          "type": "heading",
+          "attrs": {
+           "level": 3
+          },
+          "content": [
+           {
+            "type": "text",
+            "text": "Rigor clínico"
+           }
+          ]
+         },
+         {
+          "type": "paragraph",
+          "content": [
+           {
+            "type": "text",
+            "text": "Una coincidencia es apoyo a la decisión médica, no un dictamen: las coincidencias de baja resolución se marcan como potenciales."
+           }
+          ]
+         }
+        ]
+       },
+       "ancho": "lectura"
+      }
+     ]
+    },
+    {
+     "id": "47d68efcfe084b1f",
+     "ancho": 4,
+     "alineacion": "arriba",
+     "estilo": "tarjeta",
+     "bloques": [
+      {
+       "id": "273289f308e54b0a",
+       "tipo": "texto",
+       "contenido": {
+        "type": "doc",
+        "content": [
+         {
+          "type": "heading",
+          "attrs": {
+           "level": 3
+          },
+          "content": [
+           {
+            "type": "text",
+            "text": "Voluntario y gratuito"
+           }
+          ]
+         },
+         {
+          "type": "paragraph",
+          "content": [
+           {
+            "type": "text",
+            "text": "Registrarse no tiene costo y puedes retirarte cuando quieras. La donación es siempre altruista."
+           }
+          ]
+         }
+        ]
+       },
+       "ancho": "lectura"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9a92d7924a5047b0",
+   "tipo": "personas",
+   "titulo": "El equipo",
+   "elementos": [
+    {
+     "id": "150a729698ff48a8",
+     "nombre": "Nombre de la persona",
+     "cargo": "Responsable técnico",
+     "resumen": "Semblanza breve: formación, experiencia y qué hace en RedVida. (Texto de ejemplo: reemplácelo antes de publicar.)",
+     "detalle": {
+      "type": "doc",
+      "content": [
+       {
+        "type": "paragraph",
+        "content": [
+         {
+          "type": "text",
+          "text": "Detalle opcional que se lee en la ventana: grados, publicaciones, reconocimientos."
+         }
+        ]
+       }
+      ]
+     },
+     "detalleTitulo": "Trayectoria",
+     "foto": {
+      "archivoId": 2
+     }
+    },
+    {
+     "id": "3ea6bc67465641ab",
+     "nombre": "Nombre de la persona",
+     "cargo": "Coordinación médica",
+     "resumen": "Semblanza breve: formación, experiencia y qué hace en RedVida. (Texto de ejemplo: reemplácelo antes de publicar.)",
+     "detalle": {
+      "type": "doc",
+      "content": [
+       {
+        "type": "paragraph",
+        "content": [
+         {
+          "type": "text",
+          "text": "Detalle opcional que se lee en la ventana: grados, publicaciones, reconocimientos."
+         }
+        ]
+       }
+      ]
+     },
+     "detalleTitulo": "Trayectoria"
+    },
+    {
+     "id": "318bb45338b34f18",
+     "nombre": "Nombre de la persona",
+     "cargo": "Laboratorio de histocompatibilidad (HLA)",
+     "resumen": "Semblanza breve: formación, experiencia y qué hace en RedVida. (Texto de ejemplo: reemplácelo antes de publicar.)",
+     "detalle": {
+      "type": "doc",
+      "content": [
+       {
+        "type": "paragraph",
+        "content": [
+         {
+          "type": "text",
+          "text": "Detalle opcional que se lee en la ventana: grados, publicaciones, reconocimientos."
+         }
+        ]
+       }
+      ]
+     },
+     "detalleTitulo": "Trayectoria"
+    },
+    {
+     "id": "9e587fd7294e4369",
+     "nombre": "Nombre de la persona",
+     "cargo": "Protección de datos personales",
+     "resumen": "Semblanza breve: formación, experiencia y qué hace en RedVida. (Texto de ejemplo: reemplácelo antes de publicar.)",
+     "detalle": {
+      "type": "doc",
+      "content": [
+       {
+        "type": "paragraph",
+        "content": [
+         {
+          "type": "text",
+          "text": "Detalle opcional que se lee en la ventana: grados, publicaciones, reconocimientos."
+         }
+        ]
+       }
+      ]
+     },
+     "detalleTitulo": "Trayectoria"
+    }
+   ],
+   "presentacion": "ventana"
+  },
+  {
+   "id": "15941b147b634d83",
+   "tipo": "texto",
+   "contenido": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "heading",
+      "attrs": {
+       "level": 2
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Respaldo institucional"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Proyecto financiado por FODECIJAL para Atender Retos Sociales 2026 — COECyTJAL. Folio estatal 12207."
+       }
+      ]
+     }
+    ]
+   },
+   "ancho": "lectura"
+  },
+  {
+   "id": "19b5f5c3f1a44cde",
+   "tipo": "destacado",
+   "variante": "marca",
+   "icono": "corazon",
+   "titulo": "Súmate al registro",
+   "texto": "Solo necesitas tu CURP y un correo electrónico. Toma alrededor de tres minutos.",
+   "boton": {
+    "texto": "Registrarme como donador",
+    "enlace": {
+     "tipo": "ruta",
+     "ruta": "/registro"
+    }
+   }
+  }
+ ]
+}

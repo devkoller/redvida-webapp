@@ -1,0 +1,36 @@
+/**
+ * Tema de los bloques del constructor (`@redvida/bloques`) con los tokens de RedVida.
+ *
+ * El paquete pinta con variables `--mcb-*` (ver `paquetes/bloques/src/estilos.css`) y trae por
+ * defecto el tema institucional del SIA. Aquí se apuntan a los tokens de `index.css` /
+ * `paletas.css`, así que los bloques siguen la paleta elegida y el modo oscuro igual que el
+ * resto del sitio, en el sitio público y en la vista previa del panel.
+ */
+@import "@redvida/bloques/estilos.css";
+
+.mcb {
+	--mcb-primario: var(--primary);
+	--mcb-primario-texto: var(--primary-foreground);
+	--mcb-primario-letra: var(--primary-accent);
+	--mcb-primario-profundo: var(--contraste, var(--primary));
+	--mcb-acento: var(--primary-accent);
+	--mcb-acento-suave: var(--accent);
+	--mcb-texto: var(--foreground);
+	--mcb-texto-suave: var(--muted-foreground);
+	--mcb-fondo: var(--card);
+	--mcb-superficie: var(--muted);
+	--mcb-borde: var(--border);
+	--mcb-dorado: var(--primary-accent);
+	--mcb-vidrio: color-mix(in oklch, var(--card) 80%, transparent);
+	--mcb-vidrio-filo: color-mix(in oklch, var(--card) 90%, transparent);
+	--mcb-vidrio-borde: color-mix(in oklch, var(--border) 90%, transparent);
+	/* Franjas «suave» y «acento»: con los tokens del tema para que también funcionen en oscuro. */
+	--mcb-seccion-suave: color-mix(in oklch, var(--card) 75%, transparent);
+	--mcb-seccion-acento: linear-gradient(160deg, var(--accent), color-mix(in oklch, var(--muted) 80%, var(--primary) 8%));
+	--mcb-seccion-acento-borde: var(--border);
+	--mcb-radio: calc(var(--radius) + 0.375rem);
+	/* Una propiedad personalizada con `inherit` hereda la PROPIEDAD (que el padre no tiene) y cae
+	   al valor por defecto del paquete (serif); por eso va la pila de Tailwind explícita. */
+	--mcb-fuente: var(--font-sans);
+	--mcb-fuente-titulos: var(--font-sans);
+}

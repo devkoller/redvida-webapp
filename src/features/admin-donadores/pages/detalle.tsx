@@ -1,7 +1,7 @@
 import { useQuery } from "@tanstack/react-query"
 import { getRouteApi } from "@tanstack/react-router"
 import axios from "axios"
-import { Download, ShieldCheck, UserCog } from "lucide-react"
+import { ShieldCheck, UserCog } from "lucide-react"
 import { useState } from "react"
 
 import { API_URL, ENDPOINTS } from "@/api/config"
@@ -25,6 +25,7 @@ import { usePermission } from "@/stores/sessionStore"
 import { DialogoEstatus } from "../components/dialogo-estatus"
 import { EliminarDonador } from "../components/eliminar-donador"
 import { EstatusBadge } from "../components/estatus-badge"
+import { VisorConsentimiento } from "../components/visor-consentimiento"
 import { edadDe, fechaLarga, nombreCompleto } from "../data/formato"
 import type { DetalleDonador } from "../data/schema"
 
@@ -292,12 +293,10 @@ export function DonadorDetallePage() {
 													SHA-256 {c.hash_documento}
 												</p>
 											</div>
-											<Button asChild variant="outline" className="shrink-0">
-												<a href={`${API_URL}${ENDPOINTS.constancia(c.id)}`} download>
-													<Download className="size-4" />
-													Descargar constancia
-												</a>
-											</Button>
+											<VisorConsentimiento
+												codigoRegistro={donador.codigo_registro}
+												consentimiento={c}
+											/>
 										</li>
 									))}
 								</ul>

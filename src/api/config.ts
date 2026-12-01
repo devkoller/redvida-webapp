@@ -54,18 +54,7 @@ export const ENDPOINTS = {
 	mfaDesactivar: "/auth/mfa/desactivar",
 	mfaCodigos: "/auth/mfa/codigos",
 
-	/** Snapshot publicado de una página. Pública y cacheada con ETag. */
-	contenido: (slug: string) => `/contenido/${encodeURIComponent(slug)}`,
 
-	cmsPaginas: "/cms/paginas",
-	cmsBloques: (paginaId: number | string) => `/cms/paginas/${paginaId}/bloques`,
-	cmsBloque: (bloqueId: number | string) => `/cms/bloques/${bloqueId}`,
-	cmsOrden: (paginaId: number | string) => `/cms/paginas/${paginaId}/orden`,
-	cmsPublicar: (paginaId: number | string) => `/cms/paginas/${paginaId}/publicar`,
-	cmsVersiones: (paginaId: number | string) => `/cms/paginas/${paginaId}/versiones`,
-	cmsRevertir: (paginaId: number | string, versionId: number | string) =>
-		`/cms/paginas/${paginaId}/revertir/${versionId}`,
-	cmsMedia: "/cms/media",
 
 	arcoDerechos: "/arco/derechos",
 	arcoSolicitud: "/arco/solicitud",
@@ -91,6 +80,8 @@ export const ENDPOINTS = {
 
 	dashboard: "/admin/dashboard",
 	adminDonadores: "/admin/donadores",
+	consentimientoPdf: (codigo: string, id: string) =>
+		`/admin/donadores/${encodeURIComponent(codigo)}/consentimientos/${encodeURIComponent(id)}/pdf`,
 
 	elegibilidadPreguntas: "/admin/elegibilidad/preguntas",
 	elegibilidadPregunta: (id: number | string) => `/admin/elegibilidad/preguntas/${id}`,
