@@ -39,6 +39,7 @@ import {
 	bloqueEnColumnaSchema,
 	bloqueSchema,
 	entradaCatalogo,
+	mensajeDeError,
 	type Bloque,
 	type BloqueEntrada,
 	type TipoBloque,
@@ -144,7 +145,7 @@ function useLienzo(): ContextoLienzo {
 /** Mensajes de validación de un bloque dentro de una columna (los mismos que daría el servidor). */
 function erroresEnColumna(b: BloqueEntrada): string[] {
 	const r = bloqueEnColumnaSchema.safeParse(b)
-	return r.success ? [] : [...new Set(r.error.issues.map((i) => i.message))].slice(0, 4)
+	return r.success ? [] : [...new Set(r.error.issues.map(mensajeDeError))].slice(0, 4)
 }
 
 const NOMBRE_ANCHO: Record<number, string> = {
